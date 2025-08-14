@@ -1,7 +1,8 @@
-## Blockchain like 
+## Blockchain like
 
 Your task is to create a blockchain like data structure in TypeScript.
 The blockchain should have the following features:
+
 1. Add transaction
 2. Get balance
 3. Each transaction is a new block
